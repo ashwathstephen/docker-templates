@@ -1,0 +1,62 @@
+# Git
+.git
+.gitignore
+
+# CI/CD
+.github
+.gitlab-ci.yml
+Jenkinsfile
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Build artifacts
+dist
+build
+out
+target
+*.jar
+*.war
+
+# Dependencies (will be installed in container)
+node_modules
+vendor
+__pycache__
+*.pyc
+.pytest_cache
+
+# Test files
+*_test.go
+test/
+tests/
+coverage/
+*.test
+
+# Documentation
+*.md
+docs/
+
+# Docker
+Dockerfile*
+docker-compose*
+.docker
+
+# Environment
+.env*
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary
+tmp/
+temp/
+
